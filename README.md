@@ -1,4 +1,4 @@
-# Alexis Laubert
+# Alexis
 
 Développeur full-stack TypeScript à Bordeaux, avec sept ans d'expérience dans le ferroviaire.
 
