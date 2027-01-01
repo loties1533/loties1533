@@ -48,5 +48,8 @@ dépôts `holbertonschool-*`.
 
 ## Ma façon de travailler
 
-J'utilise Claude Code pour développer. Je définis le besoin et les règles, je relis les changements et je décide de ce qui
-est gardé. Des tests automatiques contrôlent chaque modification.
+Je pars d'un besoin concret, je découpe le travail en petites étapes, et chaque modification est relue puis testée
+automatiquement.
+
+TripGenie et HBNB sont des projets d'école, que j'ai présentés et expliqués à l'oral. Sur ANN Digital, Claude Code m'assiste
+pour le développement ; les règles métier et les choix de conception sont les miens.
